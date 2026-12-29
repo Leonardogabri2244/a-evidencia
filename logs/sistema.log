@@ -1,0 +1,10 @@
+2026-12-28 08:00:12 INFO usuario=admin evento=login status=sucesso ip=192.168.1.10
+2026-12-28 08:05:33 INFO usuario=joao evento=login status=sucesso ip=192.168.1.15
+2026-12-28 08:15:09 WARNING usuario=admin evento=login status=falha ip=203.0.113.50
+2026-12-28 08:15:42 WARNING usuario=admin evento=login status=falha ip=203.0.113.50
+2026-12-28 08:16:01 WARNING usuario=admin evento=login status=falha ip=203.0.113.50
+2026-12-28 08:20:17 INFO usuario=admin evento=login status=sucesso ip=203.0.113.50
+2026-12-28 08:22:45 INFO usuario=admin evento=alteracao_configuracao status=sucesso ip=203.0.113.50
+2026-12-28 08:30:00 INFO usuario=joao evento=logout status=sucesso ip=192.168.1.15
+2026-12-28 08:45:18 ERROR servico=backup evento=falha motivo=permissao_negada
+2026-12-28 09:00:00 INFO servico=backup evento=execucao status=sucesso
